@@ -1,3 +1,5 @@
+<img width="1916" height="1020" alt="屏幕截图 2026-03-06 194131" src="https://github.com/user-attachments/assets/698afd9f-c2e2-4f33-8429-715ae26857ac" />
+
 # VULN-05: PbootCMS 3.2.12 backurl Open Redirect and Reflected XSS
 
 ## Title
