@@ -1,0 +1,6 @@
+security_poc
+SECURITY_AUDIT_REPORT.md
+Dockerfile
+docker-compose.yml
+.dockerignore
+.git
