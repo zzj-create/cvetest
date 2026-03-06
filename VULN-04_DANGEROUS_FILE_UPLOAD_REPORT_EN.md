@@ -1,3 +1,5 @@
+<img width="1916" height="1020" alt="image" src="https://github.com/user-attachments/assets/ecd255b4-8e4b-4a9c-8f46-45fedf0efe15" />
+
 # VULN-04: PbootCMS 3.2.12 Dangerous File Upload
 
 ## Title
